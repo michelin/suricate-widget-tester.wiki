@@ -6,5 +6,4 @@ In this documentation we describe what is the Suricate widget tester and how to 
 
 ## 🏃 Getting started
 
-* [[Overview]] - what is the Suricate widget tester ?
-* [[Installation]] - learn how to run and use the published wigdet tester application.
+* [[Installation & running]] - learn how to run and use the published wigdet tester application.
