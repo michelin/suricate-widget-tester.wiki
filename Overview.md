@@ -1,27 +1,36 @@
-The widget tester allows developers to test the following points of a widget. It has multiple advantages:
+The **widget tester** allows developers to test a widget before deploying it into a Suricate instance. It has multiple advantages:
 
 - Fast and easy to set up and use
-- Make the development and the testing of the widgets easier and faster
-- Fully independent from Suricate. No Suricate instance is needed. Widgets do not have to be tested directly from Suricate anymore.
+- Makes the development and the testing of the widgets easier and faster
+- Offers an independant way to test widgets, instead of testing them by deploying them directly into a Suricate instance
+- Fully independent from Suricate. It is not necessary to have a Suricate instance locally to works
 
-## 📜 The JavaScript execution 
+It is able to test the following points.
 
-The widget tester will execute the JavaScript part of a widget with Nashorn, so it is possible to check that:
+## 📜 The JavaScript execution of a widget
+
+The widget tester executes the JavaScript file of a widget. It is possible to check that:
 
 - The calls to the REST APIs provide the expected responses
-- The HTTP responses processing work as expected
-- The injected widget/category parameters work as expected
-- The variable returned by the _run_ method has the expected format and contains all the required data
+- The REST APIs responses processing work as expected
+- The widget and category parameters work as expected
+- The return of the _run_ method contains all the required data with the expected format
 - The syntax of the _script.js_ file is correct
 
-## 🔩 The widget parameters
+Basically, it ensures that the widget execution works, otherwise, it helps identify the issues.
 
-The widget tester has a simplistic user interface that reads the _params.yml_ file of the widget, display the widget/category parameters and asks for the developer to fill them if necessary.
+## 🔩 The widget and category parameters
 
-The filled parameters are injected during the widget execution, so it can be possible to test they are working as expected.
+The widget tester is able to read the widget and category parameters and display them in the user interface. The user is free to fill them before they are injected in the JavaScript part for the widget execution.
+
+It ensures that the parameters work as expected during the widget execution.
 
 ## 📄 The display
 
-After the JavaScript execution, the _content.html_ file and the computed data are compiled with Mustache. The widget is displayed directly in the interface, so it can be possible to see what the widget looks like.
+The widget tester displays directly the widget in the user interface so the user can see what the widget looks like. It is possible to check that:
 
-If libraries are defined in the _description.yml_ file, they are picked up from the _libraries_ folder and injected in the DOM, so they can be available for the widget.
+- The widget rendering meets expectations
+- The computed data is displayed as expected
+- The resizing and the moving of the widget work as expected
+
+If some JavaScript libraries are defined in the _description.yml_ file, they will be picked up from the _libraries_ folder and injected in the DOM, so they can be available for the widget.
