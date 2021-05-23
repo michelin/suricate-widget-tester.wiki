@@ -1,4 +1,4 @@
-📜 Requirements
+## 📜 Requirements
 
 To run the released archives of the widget tester, you need to have:
 
