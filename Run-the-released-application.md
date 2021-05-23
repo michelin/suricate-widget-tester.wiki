@@ -14,4 +14,4 @@ The widget tester is released as a JAR archive containing the both Front-End and
 java -jar suricate-widget-tester.jar
 ```
 
-The application is accessible on http://localhost:8085/
+The application is accessible on http://localhost:8085/.
