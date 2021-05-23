@@ -3,4 +3,4 @@
 ## 🏃 Getting started
 
 * [[Overview]]
-* [[Run the release application]]
+* [[Run the released application]]
