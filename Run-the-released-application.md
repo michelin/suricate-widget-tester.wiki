@@ -4,6 +4,7 @@ To run the released archives of the widget tester, you need to have:
 
 * Java 8. You can download the AdoptOpenJDK distribution [here](https://adoptopenjdk.net/).
 * The latest released archive of the widget tester. You can download it [here](https://github.com/michelin/suricate-widget-tester/releases/latest).
+* A widgets repository that respects the repository architecture defined [here](https://github.com/michelin/suricate-widgets/wiki/Widgets-repository-architecture).
 
 ## 💨 Quick launch
 
